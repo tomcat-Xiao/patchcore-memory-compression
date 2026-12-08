@@ -1,0 +1,5 @@
+dataset,configuration,passes,median_s_per_image,iqr_low,iqr_high,run
+MVTec AD,Full,5,0.035804,0.035271,0.036107,timing_full5_mvtec_s42
+MVTec AD,Ours 10%,5,0.003943,0.003933,0.003944,g1_mvtec_ours_s42
+MPDD,Full,3,0.021465,0.021337,0.021592,g1_mpdd_full_s42
+MPDD,Ours 10%,5,0.002627,0.002620,0.002632,g1_mpdd_ours_s42

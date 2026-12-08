@@ -1,0 +1,22 @@
+{
+  "synthetic_maxdiff": 0.0,
+  "per_category": [
+    {
+      "pro_old": 0.9579441995678158,
+      "pro_fast": 0.9579441995678158,
+      "absdiff": 0.0
+    },
+    {
+      "pro_old": 0.8868921642752519,
+      "pro_fast": 0.8868921642752519,
+      "absdiff": 0.0
+    },
+    {
+      "pro_old": 0.9135997886843034,
+      "pro_fast": 0.9135997886843034,
+      "absdiff": 0.0
+    }
+  ],
+  "real_maxdiff": 0.0,
+  "pass": true
+}

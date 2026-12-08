@@ -1,0 +1,63 @@
+seed: 42
+device: cuda
+
+dataset:
+  root: ./MPDD/MPDD
+  categories: all
+  image_size: 224
+  batch_size: 8
+  train_augmentation:
+    enabled: false
+  preprocessing:
+    enabled: false
+
+backbone:
+  name: wide_resnet50_2
+  pretrained: true
+  layers: [layer2, layer3]
+
+cache:
+  enabled: true
+  dir: ./outputs/mpdd/cache
+  torch_home: ./outputs/mpdd/torch_cache
+
+# Exact memory-selection parameters from configs/ablation_ours_gpu.yaml.
+memory:
+  strategy: density_aware
+  ratio: 0.10
+  batch_size: 2048
+  selection_pool_size: 65536
+  stratified_pool: true
+  selection_dim: 128
+  kmeans_n_init: 1
+  hard_refill_fraction: 0.15
+  hard_refill_pool_size: 32768
+  hard_refill_batch_size: 512
+  density_fraction: 0.45
+  boundary_fraction: 0.15
+  adaptive_balance: true
+  adaptive_strength: 0.20
+  density_fraction_min: 0.30
+  density_fraction_max: 0.60
+  boundary_fraction_min: 0.08
+  boundary_fraction_max: 0.25
+  boundary_quantile_low: 0.70
+  boundary_quantile_high: 0.95
+  density_candidate_multiplier: 4.0
+  boundary_candidate_multiplier: 4.0
+  diversity_candidate_multiplier: 8.0
+  density_power: 0.5
+  dispersion_weight: 1.0
+
+retrieval:
+  strategy: brute
+  knn_k: 1
+  backend: torch
+  batch_size: 1024
+
+scoring:
+  image_strategy: max
+
+output:
+  dir: ./outputs/mpdd
+  run_name: mpdd_ours_10_gpu

@@ -1,0 +1,37 @@
+seed: 42
+device: cuda
+
+dataset:
+  root: ./mvtec_anomaly_detection
+  categories: all
+  image_size: 224
+  batch_size: 8
+
+backbone:
+  name: wide_resnet50_2
+  pretrained: true
+  layers: [layer2, layer3]
+
+cache:
+  enabled: true
+  dir: ./outputs/cache
+  torch_home: ./outputs/torch_cache
+
+memory:
+  strategy: coreset
+  ratio: 0.10
+  batch_size: 2048
+  approximate: true
+  pool_size: 8192
+  selection_count: 2048
+  selection_dim: 64
+
+retrieval:
+  strategy: brute
+  knn_k: 1
+  backend: torch
+  batch_size: 1024
+
+output:
+  dir: ./outputs
+  run_name: ablation_coreset_gpu

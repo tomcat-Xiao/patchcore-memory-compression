@@ -1,0 +1,272 @@
+{
+ "mvtec": {
+  "2": {
+   "ours": 0.9592,
+   "ours_sd": 0.0044,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9653,
+   "refill_sd": 0.0015,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "3": {
+   "ours": 0.9613,
+   "ours_sd": 0.0034,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9636,
+   "refill_sd": 0.0025,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "5": {
+   "ours": 0.9666,
+   "ours_sd": 0.0008,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9637,
+   "refill_sd": 0.0003,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "10": {
+   "ours": 0.9702,
+   "ours_sd": 0.0018,
+   "ours_n": 5,
+   "ours_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "refill": 0.9657,
+   "refill_sd": 0.0017,
+   "refill_n": 5,
+   "refill_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  }
+ },
+ "mpdd": {
+  "1": {
+   "ours": 0.8209,
+   "ours_sd": 0.0255,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.8868,
+   "refill_sd": 0.0081,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "2": {
+   "ours": 0.8814,
+   "ours_sd": 0.0081,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9064,
+   "refill_sd": 0.0093,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "3": {
+   "ours": 0.8983,
+   "ours_sd": 0.0035,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9083,
+   "refill_sd": 0.008,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "5": {
+   "ours": 0.906,
+   "ours_sd": 0.0078,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9153,
+   "refill_sd": 0.0088,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "6": {
+   "ours": 0.9245,
+   "ours_sd": 0.0138,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9236,
+   "refill_sd": 0.0099,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "8": {
+   "ours": 0.9297,
+   "ours_sd": 0.0198,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9251,
+   "refill_sd": 0.0129,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "10": {
+   "ours": 0.9264,
+   "ours_sd": 0.0033,
+   "ours_n": 5,
+   "ours_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "refill": 0.9168,
+   "refill_sd": 0.0091,
+   "refill_n": 5,
+   "refill_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  }
+ },
+ "visa": {
+  "2": {
+   "ours": 0.9104,
+   "ours_sd": 0.0014,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9116,
+   "refill_sd": 0.0028,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "3": {
+   "ours": 0.9113,
+   "ours_sd": 0.0025,
+   "ours_n": 3,
+   "ours_seeds": [
+    42,
+    43,
+    44
+   ],
+   "refill": 0.9102,
+   "refill_sd": 0.003,
+   "refill_n": 3,
+   "refill_seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "10": {
+   "ours": 0.9109,
+   "ours_sd": 0.0013,
+   "ours_n": 5,
+   "ours_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "refill": 0.9106,
+   "refill_sd": 0.0036,
+   "refill_n": 5,
+   "refill_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  }
+ }
+}

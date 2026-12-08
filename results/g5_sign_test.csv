@@ -1,0 +1,10 @@
+dataset,ref,n_categories,wins,p_sign
+mvtec,random,15,10,0.30175781249999994
+mvtec,coreset,15,9,0.6072387695312499
+mvtec,full,15,1,0.0009765625
+visa,random,12,9,0.14599609375
+visa,coreset,12,7,0.7744140625
+visa,full,12,1,0.00634765625
+mpdd,random,6,6,0.03125
+mpdd,coreset,6,6,0.03125
+mpdd,full,6,1,0.21875

@@ -1,0 +1,45 @@
+seed: 42
+device: cuda
+
+dataset:
+  root: ./MPDD/MPDD
+  categories: all
+  image_size: 224
+  batch_size: 8
+  train_augmentation:
+    enabled: false
+  preprocessing:
+    enabled: false
+
+backbone:
+  name: wide_resnet50_2
+  pretrained: true
+  layers: [layer2, layer3]
+
+cache:
+  enabled: true
+  dir: ./outputs/mpdd/cache
+  torch_home: ./outputs/mpdd/torch_cache
+
+# Same practical randomized Greedy Coreset settings used by the original VisA/MVTec runs.
+memory:
+  strategy: coreset
+  ratio: 0.10
+  batch_size: 2048
+  approximate: true
+  pool_size: 8192
+  selection_count: 2048
+  selection_dim: 64
+
+retrieval:
+  strategy: brute
+  knn_k: 1
+  backend: torch
+  batch_size: 1024
+
+scoring:
+  image_strategy: max
+
+output:
+  dir: ./outputs/mpdd
+  run_name: mpdd_coreset_10_gpu
